@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Produtos e Livros</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cadastro de Produtos</h1>
+
+    <form id="form-produto">
+        <input type="hidden" id="produto-id">
+
+        <label>
+            Nome:
+            <input type="text" id="nome" required>
+        </label>
+
+        <label>
+            Preço:
+            <input type="number" id="preco" step="0.01" required>
+        </label>
+
+        <label>
+            Estoque:
+            <input type="number" id="estoque" value="0" required>
+        </label>
+
+        <div class="botoes">
+            <button type="submit" id="btn-salvar-produto">Salvar</button>
+            <button type="button" id="btn-cancelar-produto" hidden>Cancelar</button>
+        </div>
+    </form>
+
+    <h2>Lista de Produtos</h2>
+
+    <table id="tabela-produtos">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Preço</th>
+                <th>Estoque</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <section class="livro-container">
+
+        <h1>Cadastro de Livros</h1>
+
+        <form id="form-livro">
+            <input type="hidden" id="livro-id">
+
+            <label>
+                Título:
+                <input type="text" id="titulo" required>
+            </label>
+
+            <label>
+                Autor:
+                <input type="text" id="autor" required>
+            </label>
+
+            <label>
+                Gênero:
+                <input type="text" id="genero" required>
+            </label>
+
+            <label>
+                Número de Páginas:
+                <input type="number" id="numero-paginas" required>
+            </label>
+
+            <label>
+                Ano de Publicação:
+                <input type="number" id="ano-publicacao" required>
+            </label>
+
+            <div class="botoes">
+                <button type="submit" id="btn-salvar-livro">Salvar</button>
+                <button type="button" id="btn-cancelar-livro" hidden>Cancelar</button>
+            </div>
+        </form>
+
+        <h2>Lista de Livros</h2>
+
+        <table id="tabela-livros">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Gênero</th>
+                    <th>Páginas</th>
+                    <th>Ano</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
